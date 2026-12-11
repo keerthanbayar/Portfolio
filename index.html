@@ -1,146 +1,615 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Keerthan Portfolio</title>
+    <title>Keerthan Bayar | Portfolio</title>
 
-<link rel="stylesheet" href="style.css">
+    <meta name="description" content="Keerthan Bayar - Enterprise Support Engineer, IT Infrastructure, Networking and MERN Stack Developer.">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
+
 <header>
-  <div class="logo">
-    <img src="images/logo (2).png" alt="logo">
-  </div>
-  <nav class="nav-menu"> 
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#projects">Projects</a>
-    <a href="#certificates">Certificates</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="hamburger" id="hamburger">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
+    <div class="logo">
+        <a href="#home">
+            <img src="images/logo (2).png" alt="Keerthan Logo">
+        </a>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
 </header>
 
+
+
 <section id="home">
-  <div class="home-content">
-    <div class="text-content">
-      <h1>Heyyy, I'm <span>Keerthan Bayar</span></h1>
-      <p>Web Developer | UI Designer | Network Engineer</p>
-      <a href="images/CV (1).pdf" class="btn">View Resume</a>
-      <div class="social-icons">
-        <a href="https://www.instagram.com/keerthan_bayar" target="_blank">
-          <img src=images/instagram.png alt="Instagram">
-        </a>
-        <a href="https://wa.me/919072927909" target="_blank">
-          <img src="images/whatsapp.png" alt="WhatsApp">
-        </a>
-        <a href="https://www.linkedin.com/in/Keerthan Hiranya" target="_blank">
-          <img src="images/linkdin.png" alt="LinkedIn">
-        </a>
-      </div>
+
+    <div class="home-content">
+
+        <div class="text-content">
+
+            <p class="welcome-text">Namasthe</p>
+
+            <h1>
+                Heyyy, I'm <span>Keerthan Bayar</span>
+            </h1>
+
+            <h2 class="home-role">
+                Enterprise Support Engineer
+            </h2>
+
+            <p class="home-description">
+                IT Infrastructure | Networking | Cloud Technologies | Web Development
+            </p>
+
+            <div class="home-buttons">
+                <a href="images/CV (1).pdf" target="_blank" class="btn">
+                    <i class="fas fa-file-pdf"></i> View Resume
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://www.instagram.com/keerthan_bayar"
+                   target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/instagram.png" alt="Instagram">
+                </a>
+
+                <a href="https://wa.me/919072927909"
+                   target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <img src="images/whatsapp.png" alt="WhatsApp">
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="images/linkdin.png" alt="LinkedIn">
+                </a>
+
+                <a href="https://github.com/keerthanbayar"
+                   target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="image-content">
+            <div class="avatar-circle">
+                <img src="images/bro.png" alt="Keerthan" class="avatar">
+            </div>
+        </div>
+
     </div>
-    <div class="image-content">
-      <img src="images/home.png" alt="Bro" class="avatar">
-    </div>
-  </div>
-</section>
-<section id="about">
-  <div class="about-container">
-    <div class="about-image">
-      <img src="images/kee.jpeg" alt="Keerthan" class="profile">
-    </div>
-    <div class="about-text">
-      <h2>About Me</h2>
-      <p>
-        Hi, I'm Keerthan. I recently completed my graduation with a good academic score.
-        I am looking for an opportunity where I can use my knowledge and skills to contribute
-        to an organization and grow professionally.
-      </p>
-      <p>
-        I have knowledge in web development, web design, cybersecurity, and network configuration.
-        I am ready to take on challenges, solve problems, and continue learning new technologies
-        that will be useful in the future.
-      </p>
-      <p>
-        I have also completed several certification courses from different platforms, which helped
-        me strengthen my technical skills and practical understanding.
-      </p>
-    </div>
-  </div>
-</section>
-<section id="education">
-  <div class="education-container">
-    <h2>Education</h2>
-    <div class="education-box">
-      <h3>Master's Degree</h3>
-      <span>2023 - 2025</span>
-      <p>Completed post-graduation with a 7.6 CGPA from St. Aloysius College, Institute of Management and Information Technology.</p>
-    </div>
-    <div class="education-box">
-      <h3>Bachelor's Degree</h3>
-      <span>2020 - 2023</span>
-      <p>Completed graduation with a 70 percentege from Swamy Vivekananda Degree College, Puttur.</p>
-    </div>
-  </div>
-</section>
-<section id="projects">
-  <h2 class="section-title">Projects</h2>
-  <div class="project-container">
-    <div class="card">
-      <h3>Invoice Generator</h3>
-      <p>Web application to generate invoices automatically and export them as PDF.</p>
-      <a href="https://your-live-link.com" target="_blank" class="project-btn">Live Demo</a>
-    </div>
-    <div class="card">
-      <h3>Portfolio Website</h3>
-      <p>Responsive personal portfolio built using HTML, CSS, and JavaScript.</p>
-      <a href="https://your-live-link.com" target="_blank" class="project-btn">Live Demo</a>
-    </div>
-  </div>
-</section>
-<section id="certificates">
-  <h2 class="section-title">Certificates</h2>
-  <div class="cert-slider">
-    <div class="cert-track">
-      <div class="cert-card"><img src="images/a.jpeg" alt="Certificate 1"></div>
-      <div class="cert-card"><img src="images/b.jpeg" alt="Certificate 2"></div>
-      <div class="cert-card"><img src="images/c.png" alt="Certificate 3"></div>
-      <div class="cert-card"><img src="images/e.png" alt="Certificate 4"></div>
-      <div class="cert-card"><img src="images/f.png" alt="Certificate 5"></div>
-    </div>
-  </div>
-</section>
-<section id="contact">
-  <h2 class="section-title">Get In Touch</h2>
-  <form action="https://formspree.io/f/xzdkkkek" method="POST">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Email" required>
-    <textarea name="message" placeholder="Message" required></textarea>
-    <button type="submit">Send Message</button>
-  </form>
+
+    <a href="#about" class="scroll-down">
+        <i class="fas fa-chevron-down"></i>
+    </a>
+
 </section>
 
+<section id="about">
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/kee.jpeg" alt="Keerthan Bayar" class="profile">
+        </div>
+
+        <div class="about-text">
+
+            <p class="section-subtitle">GET TO KNOW ME</p>
+
+            <h2>About Me</h2>
+
+            <p>
+                Hi, I'm Keerthan Bayar, an IT professional with hands-on
+                experience in enterprise infrastructure, server and storage
+                systems, networking and hardware testing.
+            </p>
+
+            <p>
+                I also have a background in MERN stack web development and
+                UI design, with practical experience building web applications
+                and working with modern technologies.
+            </p>
+
+            <p>
+                I enjoy learning new technologies, solving technical problems
+                and developing my skills across IT infrastructure, networking,
+                cloud technologies and software development.
+            </p>
+
+            <div class="about-highlights">
+
+                <div class="highlight">
+                    <i class="fas fa-server"></i>
+                    <span>IT Infrastructure</span>
+                </div>
+
+                <div class="highlight">
+                    <i class="fas fa-network-wired"></i>
+                    <span>Networking</span>
+                </div>
+
+                <div class="highlight">
+                    <i class="fas fa-code"></i>
+                    <span>Web Development</span>
+                </div>
+
+                <div class="highlight">
+                    <i class="fas fa-cloud"></i>
+                    <span>Cloud Technologies</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="education">
+
+    <div class="education-container">
+
+        <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-grid">
+
+            <div class="education-box">
+
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <span class="education-year">2023 - 2025</span>
+
+                <h3>Master's Degree</h3>
+
+                <h4>St. Aloysius College</h4>
+
+                <p>
+                    Institute of Management and Information Technology
+                </p>
+
+                <span class="education-score">7.6 CGPA</span>
+
+            </div>
+
+
+            <div class="education-box">
+
+                <div class="education-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+
+                <span class="education-year">2020 - 2023</span>
+
+                <h3>Bachelor's Degree</h3>
+
+                <h4>Swamy Vivekananda Degree College</h4>
+
+                <p>Puttur</p>
+
+                <span class="education-score">70%</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="experience">
+
+    <div class="experience-container">
+
+        <p class="section-subtitle">MY PROFESSIONAL JOURNEY</p>
+
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="experience-card">
+
+            <div class="experience-header">
+
+                <div>
+                    <h3>Enterprise Support Engineer</h3>
+                    <h4>Sureworks Infotech Pvt. Limited</h4>
+                    <p class="experience-location">
+                        <i class="fas fa-location-dot"></i>
+                        Raghuvanahalli, Bangalore
+                    </p>
+                </div>
+
+                <span class="experience-status">
+                    Currently Working
+                </span>
+
+            </div>
+
+            <p class="experience-duration">
+                <i class="far fa-calendar-alt"></i>
+                December 2025 – Present
+            </p>
+
+            <p class="experience-intro">
+                Working on enterprise IT infrastructure, including server
+                and storage hardware testing, configuration, networking
+                and infrastructure support.
+            </p>
+
+            <h4 class="experience-heading">Key Responsibilities</h4>
+
+            <ul>
+                <li>
+                    Perform hardware testing and validation of enterprise
+                    servers, storage systems and IT assets.
+                </li>
+
+                <li>
+                    Configure and test server and storage infrastructure.
+                </li>
+
+                <li>
+                    Work with active and passive networking infrastructure.
+                </li>
+
+                <li>
+                    Support network connectivity, security and
+                    infrastructure-related activities.
+                </li>
+
+                <li>
+                    Perform IT asset verification and infrastructure testing.
+                </li>
+
+                <li>
+                    Work with cloud networking and data-related
+                    infrastructure activities.
+                </li>
+            </ul>
+
+            <h4 class="experience-heading">Hardware & Networking Brands</h4>
+
+            <div class="experience-skills">
+                <span>Dell</span>
+                <span>HP / HPE</span>
+                <span>Lenovo</span>
+                <span>Cisco</span>
+                <span>NetApp</span>
+                <span>IBM</span>
+                <span>Fortinet</span>
+                <span>Aruba</span>
+                <span>Huawei</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <div class="skills-container">
+
+        <p class="section-subtitle">WHAT I WORK WITH</p>
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3>Server & Hardware</h3>
+                <div class="skill-tags">
+                    <span>Server Configuration</span>
+                    <span>Hardware Testing</span>
+                    <span>IT Infrastructure</span>
+                    <span>IT Assets</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Storage</h3>
+                <div class="skill-tags">
+                    <span>Storage Configuration</span>
+                    <span>Storage Testing</span>
+                    <span>Data Infrastructure</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h3>Networking</h3>
+                <div class="skill-tags">
+                    <span>Active Networking</span>
+                    <span>Passive Networking</span>
+                    <span>Network Configuration</span>
+                    <span>Network Troubleshooting</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+                <h3>Security</h3>
+                <div class="skill-tags">
+                    <span>Network Security</span>
+                    <span>Infrastructure Security</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3>Cloud Technologies</h3>
+                <div class="skill-tags">
+                    <span>Cloud Networking</span>
+                    <span>AWS Fundamentals</span>
+                    <span>Cloud Infrastructure Learning</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Web Development</h3>
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>React.js</span>
+                    <span>Node.js</span>
+                    <span>MongoDB</span>
+                    <span>Express.js</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <p class="section-subtitle">MY RECENT WORK</p>
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-container">
+
+        <div class="card regal-card">
+
+            <div class="project-icon">
+                <i class="fas fa-house-chimney"></i>
+            </div>
+
+            <h3>Regal Roofing</h3>
+
+            <p>
+                A MERN stack-based roofing materials booking platform
+                that allows customers to browse products and place
+                orders online with secure payment integration.
+            </p>
+
+            <div class="project-tech">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+            </div>
+
+            <a href="https://github.com/keerthanbayar/RegalRoofing"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-btn">
+                <i class="fab fa-github"></i> GitHub Repository
+            </a>
+
+        </div>
+
+
+        <div class="card eatopia-card">
+
+            <div class="project-icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+
+            <h3>Eatopia</h3>
+
+            <p>
+                A college canteen food ordering application built
+                using the MERN stack, supporting customer orders,
+                dine-in, take-out and admin management.
+            </p>
+
+            <div class="project-tech">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+            </div>
+
+            <a href="https://github.com/keerthanbayar/Eatopia"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-btn">
+                <i class="fab fa-github"></i> GitHub Repository
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="certificates">
+
+    <p class="section-subtitle">MY LEARNING JOURNEY</p>
+
+    <h2 class="section-title">Certificates</h2>
+
+    <div class="cert-slider">
+
+        <div class="cert-track">
+
+            <div class="cert-card">
+                <img src="images/a.jpeg" alt="Certificate 1">
+            </div>
+
+            <div class="cert-card">
+                <img src="images/b.jpeg" alt="Certificate 2">
+            </div>
+
+            <div class="cert-card">
+                <img src="images/c.png" alt="Certificate 3">
+            </div>
+
+            <div class="cert-card">
+                <img src="images/e.png" alt="Certificate 4">
+            </div>
+
+            <div class="cert-card">
+                <img src="images/f.png" alt="Certificate 5">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <p class="section-subtitle">LET'S CONNECT</p>
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's Talk</h3>
+
+            <p>
+                Have an opportunity, project or technical discussion?
+                Feel free to contact me.
+            </p>
+
+            <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <span>Contact me through the form</span>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/keerthanbayar" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+
+        </div>
+
+
+        <form action="https://formspree.io/f/xzdkkkek" method="POST">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Your Message"
+                      rows="6"
+                      required></textarea>
+
+            <button type="submit">
+                Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
 
 <footer>
-<p>Thank you for visiting!</p>
-<p>©Keerthan Bayar</p>
+
+    <p>Designed & Developed by <strong>Keerthan Bayar</strong></p>
+
+    <p>Thank you for visiting!</p>
+
+    <p class="copyright">
+        © <span id="year"></span> Keerthan Bayar. All Rights Reserved.
+    </p>
 
 </footer>
+
 
 <script src="script.js"></script>
 
 </body>
-
 </html>
