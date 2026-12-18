@@ -61,7 +61,7 @@
         ["Self decompressing the image : BAR2", 0],
         ["OK:[OK]", 150],
         ["", 80],
-        ["Cisco IOS Software, KEERTHAN-PORTFOLIO Software (K-ENTERPRISE-M), Version 1.0(2026)", 250],
+        ["KH IOS Software, KEERTHAN-PORTFOLIO Software (K-ENTERPRISE-M), Version 1.0(2026)", 250],
         ["Technical Support: Enterprise Support Engineer, IT Infrastructure | Networking | Cloud | Web", 250],
         ["Compiled Fri 18-Dec-26 by keerthan", 200],
         ["", 100],
@@ -168,17 +168,16 @@
             screen.removeEventListener("click", once);
             go();
         });
-        // Auto-continue so mobile users aren't stuck
+       
         setTimeout(go, 2500);
     }
 
-    /* ---------- prompt ---------- */
     function newPrompt() {
         if (input) input.disabled = true;
         var row = document.createElement("div");
         row.className = "cli-prompt-row";
         row.innerHTML = '<span class="cli-prompt">' + esc(PROMPT) + "</span>";
-        // Typed text is shown as plain text; the real input is invisible
+        
         var typed = document.createElement("span");
         typed.className = "cli-typed";
         var cursor = document.createElement("span");
@@ -207,7 +206,7 @@
         scrollDown();
     }
 
-    /* ---------- the 10 commands ---------- */
+
     var line = '<span class="cli-dim">------------------------------------------------------------</span>';
 
     var commands = [
