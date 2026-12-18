@@ -234,7 +234,7 @@
     }
 
     function cmdVersion() {
-        print("Cisco IOS Software, KEERTHAN-PORTFOLIO Software, Version 1.0(2026)");
+        print("KH IOS Software, KEERTHAN-PORTFOLIO Software, Version 1.0(2026)");
         print(line);
         print("Hostname          : Keerthan-Bayar");
         print("Role              : Enterprise Support Engineer");
