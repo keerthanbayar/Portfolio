@@ -1,0 +1,81 @@
+#ciscoCli {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    flex-direction: column;
+    background: #000;
+    color: #fff;
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.5;
+}
+#ciscoCli.open { display: flex; }
+
+.cli-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 14px;
+    background: #000;
+    border-bottom: 1px solid #fff;
+    font-size: 13px;
+    color: #fff;
+}
+.cli-bar .cli-dots { display: none; }
+.cli-bar button {
+    background: #000;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 4px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+.cli-bar button:hover { background: #fff; color: #000; }
+
+#cliScreen {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 16px 30px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    cursor: text;
+}
+#cliScreen a { color: #fff; text-decoration: underline; }
+
+
+.cli-ok, .cli-warn, .cli-err, .cli-dim, .cli-hl { color: #fff; }
+
+.cli-line { min-height: 1.5em; }
+.cli-prompt-row { display: flex; align-items: baseline; }
+.cli-prompt { color: #fff; white-space: pre; margin-right: 8px; }
+.cli-typed { white-space: pre-wrap; word-break: break-all; }
+.cli-cursor {
+    display: inline-block;
+    width: 0.6em;
+    height: 1.1em;
+    background: #fff;
+    vertical-align: text-bottom;
+    animation: cliBlink 1s steps(1) infinite;
+}
+@keyframes cliBlink { 50% { opacity: 0; } }
+
+#cliInput {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    border: none;
+    outline: none;
+    padding: 0;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    #ciscoCli { font-size: 12.5px; }
+    #cliScreen { padding: 10px 10px 30px; }
+}
